@@ -6,8 +6,14 @@
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://joosh-sonder.github.io/rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest news headlines from MuggleNet's HBO Harry Potter TV series hub page.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:22:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:39:19 +0000</lastBuildDate>
     <generator>Custom scraper (build_feed.py)</generator>
+    <item>
+      <title>HBO Just Dropped a New Harry Potter Trailer, and There’s a Lot to Unpack</title>
+      <link>https://mugglenet.com/2026/12/hbo-harry-potter-new-trailer-december-2026/</link>
+      <guid isPermaLink="true">https://mugglenet.com/2026/12/hbo-harry-potter-new-trailer-december-2026/</guid>
+      <pubDate>Tue, 08 Dec 2026 20:39:19 +0000</pubDate>
+    </item>
     <item>
       <title>The Best Harry Potter Christmas Gifts for Readers, Collectors and More</title>
       <link>https://mugglenet.com/2026/12/best-harry-potter-christmas-gifts-2026/</link>
@@ -73,12 +79,6 @@
       <link>https://mugglenet.com/2026/10/harry-potter-christmas-lights-oxford-street/</link>
       <guid isPermaLink="true">https://mugglenet.com/2026/10/harry-potter-christmas-lights-oxford-street/</guid>
       <pubDate>Wed, 07 Oct 2026 19:28:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Does the Paramount-Warner Bros. Merger Mean for Harry Potter?</title>
-      <link>https://mugglenet.com/2026/10/paramount-warner-bros-merger-harry-potter-future/</link>
-      <guid isPermaLink="true">https://mugglenet.com/2026/10/paramount-warner-bros-merger-harry-potter-future/</guid>
-      <pubDate>Fri, 02 Oct 2026 18:04:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
