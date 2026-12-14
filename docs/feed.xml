@@ -6,8 +6,14 @@
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://joosh-sonder.github.io/rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest news headlines from MuggleNet's HBO Harry Potter TV series hub page.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:37:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:35:33 +0000</lastBuildDate>
     <generator>Custom scraper (build_feed.py)</generator>
+    <item>
+      <title>HBO’s New Harry Potter Trio Gives Their First Live Interview Together on ‘Today’</title>
+      <link>https://mugglenet.com/2026/12/hbo-harry-potter-trio-first-live-interview-today-show/</link>
+      <guid isPermaLink="true">https://mugglenet.com/2026/12/hbo-harry-potter-trio-first-live-interview-today-show/</guid>
+      <pubDate>Mon, 14 Dec 2026 21:35:33 +0000</pubDate>
+    </item>
     <item>
       <title>Will HBO’s Harry Potter Finally Include These Missing Book Scenes? Play Along With Our Magical Bingo Game</title>
       <link>https://mugglenet.com/2026/12/harry-potter-hbo-bingo-game/</link>
@@ -73,12 +79,6 @@
       <link>https://mugglenet.com/2026/10/harry-potter-hbo-poster-first-look-hogwarts-castle/</link>
       <guid isPermaLink="true">https://mugglenet.com/2026/10/harry-potter-hbo-poster-first-look-hogwarts-castle/</guid>
       <pubDate>Thu, 29 Oct 2026 17:35:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>HBO’s “Harry Potter” Just Cast Three More Characters, Including One the Movies Left Out</title>
-      <link>https://mugglenet.com/2026/10/harry-potter-hbo-casts-james-lily-potter-charlie-weasley/</link>
-      <guid isPermaLink="true">https://mugglenet.com/2026/10/harry-potter-hbo-casts-james-lily-potter-charlie-weasley/</guid>
-      <pubDate>Tue, 27 Oct 2026 19:26:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
