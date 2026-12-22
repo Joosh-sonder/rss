@@ -6,8 +6,14 @@
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://joosh-sonder.github.io/rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest news headlines from MuggleNet's HBO Harry Potter TV series hub page.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:43:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:42:55 +0000</lastBuildDate>
     <generator>Custom scraper (build_feed.py)</generator>
+    <item>
+      <title>Where to Watch HBO’s “Harry Potter” TV Series: Full Episode Release Schedule and Streaming Guide</title>
+      <link>https://mugglenet.com/2026/12/where-to-watch-harry-potter-tv-series/</link>
+      <guid isPermaLink="true">https://mugglenet.com/2026/12/where-to-watch-harry-potter-tv-series/</guid>
+      <pubDate>Tue, 22 Dec 2026 17:42:55 +0000</pubDate>
+    </item>
     <item>
       <title>HBO Reveals Eight-Part “Harry Potter” Documentary Series, “Making Magic”</title>
       <link>https://mugglenet.com/2026/12/hbo-harry-potter-making-magic-documentary-series/</link>
@@ -73,12 +79,6 @@
       <link>https://mugglenet.com/2026/11/hbo-harry-potter-trio-scholastic-interview/</link>
       <guid isPermaLink="true">https://mugglenet.com/2026/11/hbo-harry-potter-trio-scholastic-interview/</guid>
       <pubDate>Sun, 15 Nov 2026 19:51:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>HBO Releases First Full “Harry Potter” Clip, Revealing a Scene That Wasn’t in the Books</title>
-      <link>https://mugglenet.com/2026/11/hbo-harry-potter-first-full-clip-welcome-feast/</link>
-      <guid isPermaLink="true">https://mugglenet.com/2026/11/hbo-harry-potter-first-full-clip-welcome-feast/</guid>
-      <pubDate>Sun, 15 Nov 2026 19:51:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
